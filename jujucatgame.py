@@ -441,7 +441,7 @@ big_font = pygame.font.SysFont(None, 72)
 
 # Load background music
 music_loaded = False
-music_file_path = "/Users/joao/Developer/polianapiano/polianapiano.com/juju17reaper.wav"
+music_file_path = "./juju17reaper.wav"
 
 # Check if file exists first
 import os
